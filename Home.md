@@ -1,0 +1,1 @@
+Magical Grid is an exercise created by Brian Voong -> [LetsBuildThatApp](https://www.letsbuildthatapp.com) for iOS developers.  I'm creating my own little framework here as a roadmap for future projects, as a way to streamline the process.  
