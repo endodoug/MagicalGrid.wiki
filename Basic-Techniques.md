@@ -9,6 +9,7 @@
 ## UIKit
 1. Creating a UIView (redView initially) and adding it as a subView.
 2. Used `.layer.borderColor` + `.layer.borderWidth` to created a border for each box.  `.layer.borderColor` requireds `cgColor`
+3. Use a gestureRecognizer to handle panning.
 
 ## Programming
 1. Use a for in loop to quickly created more UIViews (redViews), then modify the x, y coordinate to position them. In this app - I made a horizontal row of boxes.
@@ -16,4 +17,8 @@
 
 ## Refactoring
 1. Changed `redView` to `boxView` since the boxes were changed to random colors.
+
+## GitHubbing
+1. Commit often.
+2. Use a branch when implementing new features.
 
