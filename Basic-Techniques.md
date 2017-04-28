@@ -7,9 +7,13 @@
 4. Add the project to GitHub.
 
 ## UIKit
-1. Creating a UIView (redBox initially) and adding it as a subView.
+1. Creating a UIView (redView initially) and adding it as a subView.
+2. Used `.layer.borderColor` + `.layer.borderWidth` to created a border for each box.  `.layer.borderColor` requireds `cgColor`
 
 ## Programming
-1. Use a for in loop to quickly created more UIViews (redBoxes), then modify the x, y coordinate to position them. In this app - I made a horizontal row of boxes.
+1. Use a for in loop to quickly created more UIViews (redViews), then modify the x, y coordinate to position them. In this app - I made a horizontal row of boxes.
 2. Embed the for loop into another for loop to even more boxes and position them.  Used to create more rows and stack them horizontally - the grid.
+
+## Refactoring
+1. Changed `redView` to `boxView` since the boxes were changed to random colors.
 
