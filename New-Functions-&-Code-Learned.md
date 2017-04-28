@@ -1,5 +1,5 @@
 ## Random Color Constructor
-Simple function for generating a random color.
+Simple function for generating a random color. `drand48()` returns a random number as a double, so it needs to be cast as a CGFloat to work with UIColor
 
     func randomColor() -> UIColor {
       let red = CGFloat(drand48())
