@@ -16,6 +16,7 @@
 2. Embed the for loop into another for loop to even more boxes and position them.  Used to create more rows and stack them horizontally - the grid.
 3. Another for in loop to determine the location of the touched subview (colored box) -> [Commit](https://github.com/endodoug/MagicalGrid/commit/461706e23ac625b9df400c6c69b45d0157ff5399)
 4. Create a dictionary and fill it with key: value pairs. In this case, the value is a UIView (colored boxes). I filled the dictionary in the same loop created in #2 above.  -> [Commit](https://github.com/endodoug/MagicalGrid/commit/e3df288031489841c38f8a2167cf48da71c7289e)
+5. Use the dictionary created in #4 to determine the touched UIViews (colored boxes).  This is much more efficient because we are not looping through all the subViews.
 
 ## Refactoring
 1. Changed `redView` to `boxView` since the boxes were changed to random colors.
