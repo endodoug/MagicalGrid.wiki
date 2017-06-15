@@ -14,6 +14,7 @@
 ## Programming
 1. Use a for in loop to quickly created more UIViews (redViews), then modify the x, y coordinate to position them. In this app - I made a horizontal row of boxes.
 2. Embed the for loop into another for loop to even more boxes and position them.  Used to create more rows and stack them horizontally - the grid.
+3. Another for in loop to determine the location of the touched subview (colored box) -> [Committed](461706e23ac625b9df400c6c69b45d0157ff5399)
 
 ## Refactoring
 1. Changed `redView` to `boxView` since the boxes were changed to random colors.
@@ -21,4 +22,3 @@
 ## GitHubbing
 1. Commit often.
 2. Use a branch when implementing new features.
-
