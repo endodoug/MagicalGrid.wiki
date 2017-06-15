@@ -10,7 +10,7 @@
 1. Creating a UIView (redView initially) and adding it as a subView.
 2. Used `.layer.borderColor` + `.layer.borderWidth` to created a border for each box.  `.layer.borderColor` requireds `cgColor`
 3. Use a gestureRecognizer to handle panning.
-4. Animated the touched boxes with UIView.animate.
+4. Animated the touched boxes with `UIView.animate`.
 
 ## Programming
 1. Use a for in loop to quickly created more UIViews (redViews), then modify the x, y coordinate to position them. In this app - I made a horizontal row of boxes.
@@ -21,7 +21,7 @@
 
 ## Refactoring
 1. Changed `redView` to `boxView` since the boxes were changed to random colors.
-2. Used a guard for the 'boxView' in the 'handlePan' function to remove the forced unwrap.
+2. Used a guard for the `boxView` in the `handlePan` function to remove the forced unwrap.
 
 ## GitHubbing
 1. Commit often.
